@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# EEG arrays + checkpoints (large; fetch raw from OpenNeuro, retrain locally)
+*.npy
+*.npz
+*.fif
+*.set
+*.edf
+*.bdf
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+
+# Results / logs / build artefacts
+*.log
+*.csv
+*.tsv
+*.json
+*.jsonl
+results/
+checkpoints/
+viz_out/
+logs/
+
+# Notebooks (kept out of code repo)
+*.ipynb
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
